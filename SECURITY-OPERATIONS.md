@@ -22,7 +22,6 @@ All times are UTC. Pull requests and pushes to `main` also run the applicable sc
 | Monday 10:47 | IDS Rule Converter | Shared ruleset | Trivy, full-history Gitleaks, Bandit, dependency audit, CodeQL, and native engine validation |
 | Tuesday 08:31 | AWS GovHawk Efficiency Analyzer | Shared ruleset | Trivy, full-history Gitleaks, dependency audit, and extended CodeQL default setup |
 | Tuesday 11:13 | FusionTechStrategies profile | Disabled because the repository contains documentation and workflow configuration only | Trivy, full-history Gitleaks, and Markdown validation |
-| Wednesday 08:43 | Ultra-Fast Proxy Fetcher and Tester | Shared ruleset | Trivy, full-history Gitleaks, Bandit, dependency audit, and extended CodeQL default setup |
 | Thursday 08:17 | Bedrock Guardrail Firewall | Automatic ruleset with the documented Python 3.7 compatibility exclusion | Trivy, full-history Gitleaks, Bandit, dependency audits, CodeQL, and adversarial tests |
 | Thursday 08:53 | AWS Chaos Engineering Framework | Shared ruleset | Trivy, full-history Gitleaks, Bandit, dependency audits, and CodeQL |
 | Friday 09:07 | WCAG 2.2 Site and PDF Scanner | Executable Python and validation code only | Trivy, full-history Gitleaks, Bandit, dependency audits, CodeQL, browser tests, and package validation |
